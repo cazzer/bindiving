@@ -27,7 +27,7 @@ export async function runSearch(
 
   const response = await openai.responses.create({
     stream: false,
-    model: 'gpt-5-mini',
+    model: 'gpt-6-luna',
     reasoning: { effort: 'low' },
     tools: [{ type: 'web_search' }],
     input: [

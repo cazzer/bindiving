@@ -47,7 +47,7 @@ const streamSearch = async (request: Request) => {
   const openaiBody = isMoreOptions
     ? {
         stream: true,
-        model: 'gpt-5-mini',
+        model: 'gpt-6-luna',
         reasoning: { effort: 'low' },
         tools: [{ type: 'web_search' }],
         previous_response_id: previousResponseId,
@@ -55,7 +55,7 @@ const streamSearch = async (request: Request) => {
       }
     : {
         stream: true,
-        model: 'gpt-5-mini',
+        model: 'gpt-6-luna',
         reasoning: { effort: 'low' },
         tools: [{ type: 'web_search' }],
         input: [
